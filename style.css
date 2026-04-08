@@ -1,0 +1,48 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Anton", sans-serif;
+
+  background: linear-gradient(to bottom, #6ec6c9, #ff9bac);
+}
+
+.parent {
+  text-align: center;
+  color: #db4a75;
+}
+
+.child1 {
+  width: 400px;
+  height: 450px;
+  background-color: rgb(255, 155, 172);
+  display: inline-block;
+  border-radius: 25px;
+  overflow: hidden;
+  margin-top: 80px;
+
+  /* use la sombra #61 */
+  box-shadow: rgb(85, 91, 255) 0px 0px 0px 3px, rgb(31, 193, 27) 0px 0px 0px 6px, rgb(255, 217, 19) 0px 0px 0px 9px, rgb(255, 156, 85) 0px 0px 0px 12px, rgb(255, 85, 85) 0px 0px 0px 15px;
+}
+
+img {
+  width: 200px;
+  display: block;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+ul {
+  text-align: left;
+  font-size: 25px;
+  background-color: pink;
+  border-radius: 25px;
+  width: 350px;
+  height: 150px;
+  margin: auto;
+}
